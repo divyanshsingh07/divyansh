@@ -4,3 +4,5 @@ dist/
 .DS_Store
 CONTENT_INVENTORY.md
 PORTFOLIO_SOURCE_DOCUMENT.md
+.vercel
+.env*

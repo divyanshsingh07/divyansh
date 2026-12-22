@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://devdivyansh.tech/sitemap.xml
+Sitemap: https://www.devdivyansh.tech/sitemap.xml
