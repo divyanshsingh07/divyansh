@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.taste-skill/
+.DS_Store
+CONTENT_INVENTORY.md
+PORTFOLIO_SOURCE_DOCUMENT.md
